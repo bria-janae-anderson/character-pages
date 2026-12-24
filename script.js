@@ -22,11 +22,11 @@ async function loadPage() {
 
     const data = await response.json();
     console.log(data);
-
-    const totalPages = Math.ceil(data.info.count / 20);
+    let totalPages = Math.ceil(data.info.count / 20);
+    console.log(totalPages);
     pageLabel.textContent = `Page ${page} of ${totalPages}`;
-    prevButton.disabled = page === 1;
-    nextButton.disabled = page === totalPages;
+    nextButton.disable = page === 42;
+    prevButton.disable = page === 1;
 
     statusText.textContent = "";
 
